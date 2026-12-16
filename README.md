@@ -1,6 +1,6 @@
 # Hi 👋, I'm Ricardo Caçador
  
-**Full Stack Developer** · MSc in Software Engineering, University of Minho · Viana do Castelo, Portugal
+**Full-Stack Developer** · MSc in Software Engineering, University of Minho · Viana do Castelo, Portugal
  
 I build web and mobile products end to end, from the database and API to the interface. Most of my side projects start as something I need for my hobbies, like football and running.
  
@@ -11,7 +11,7 @@ I build web and mobile products end to end, from the database and API to the int
  
 ## 💼 Experience
  
-- **Freelance Full Stack Developer** (2026–Present): websites and web apps for local businesses
+- **Freelance Full-Stack Developer** (2026–Present): websites and web apps for local businesses
 - **Full-Stack Developer @ Álvaro Amorim App** (2025–2026): live scores and results for the Viana do Castelo Football Association
 - **Full-Stack Developer @ FidScore** (2022–2025): mobile app with AI-powered football match insights, on Google Play and the App Store
  
